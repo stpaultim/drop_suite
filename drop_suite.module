@@ -201,11 +201,11 @@ function _drop_suite_is_narrow_page($path) {
     '#^drop/tasks/\d+$#',
     '#^drop/tasks/add$#',
     '#^drop/tasks/\d+/edit$#',
-    // Goals list, individual goal view, and forms.
-    '#^drop/goals$#',
-    '#^drop/goals/manage/\d+$#',
-    '#^drop/goals/manage/add$#',
-    '#^drop/goals/manage/\d+/edit$#',
+    // Habits list, individual habit view, and forms.
+    '#^drop/habits$#',
+    '#^drop/habits/manage/\d+$#',
+    '#^drop/habits/manage/add$#',
+    '#^drop/habits/manage/\d+/edit$#',
     // Time entry edit.
     '#^drop/time/entry/\d+/edit$#',
     // Docs list and add form. The canonical doc view path is node/{nid},
@@ -2550,7 +2550,7 @@ function drop_suite_form_user_admin_permissions_alter(&$form, &$form_state, $for
     'drop_docs',
     'dropemail',
     'drop_files',
-    'dropgoals',
+    'drop_habits',
     'dropmonitor',
     'dropnewsletter',
     'dropstrategic',

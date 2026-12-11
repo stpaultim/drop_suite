@@ -183,7 +183,7 @@ $output['actions'] = array(
 - "Add new X" on a listing page (→ Local Actions).
 - Site-wide or section-level navigation (→ Primary nav / Section nav).
 
-**Existing usage:** Drop CRM (org/household contact view pages), DropTasks (list page), DropGoals (history page), DropTickets (ticket list shortcut buttons). New entity view pages should follow the same pattern.
+**Existing usage:** Drop CRM (org/household contact view pages), DropTasks (list page), Drop Habits (history page), DropTickets (ticket list shortcut buttons). New entity view pages should follow the same pattern.
 
 ## Tables
 
@@ -264,7 +264,7 @@ The section nav block (placed in the layout) provides sub-page links automatical
 | drop_crm     | drop/crm        | Summary counts + outreach goal widget  |
 | droptasks   | drop/tasks      | Filter tabs + themed task list         |
 | droptime    | drop/time       | Date nav + timer + daily entry list    |
-| dropgoals   | drop/goals      | Goal cards with completion rates       |
+| drop_habits   | drop/habits      | Habit cards with completion rates       |
 | drop_docs    | drop/docs       | Document list                          |
 
 ## Page Width
@@ -583,7 +583,7 @@ _Last checked April 2026. The Person, Organization and Household rows (one share
 |-----------------|--------------|-------------|------------|-----------------|--------|--------------|
 | Ticket          | droptickets  | Yes         | Two-column | Needs fix       | Yes    | Yes          |
 | Task            | droptasks    | No          | Single     | Needs fix       | Yes    | No           |
-| Goal            | dropgoals    | No          | Single     | Needs fix       | Yes    | Yes          |
+| Habit           | drop_habits    | No          | Single     | Needs fix       | Yes    | Yes          |
 | Time Entry      | droptime     | No          | Single     | Needs fix       | Yes    | No           |
 | Person          | drop_crm      | Yes         | Two-column | Yes (99)        | Yes    | Yes          |
 | Organization    | drop_crm      | Yes         | Two-column | Yes (99)        | Yes    | Yes          |

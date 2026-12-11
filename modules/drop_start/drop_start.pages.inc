@@ -167,7 +167,7 @@ function _drop_start_entity_type_labels() {
     'crm_membership_term'    => t('Membership terms'),
     'crm_membership_payment' => t('Membership payments'),
     'drop_task'              => t('Tasks'),
-    'drop_goal'              => t('Habits'),
+    'drop_habit'              => t('Habits'),
     'drop_time_entry'        => t('Time entries'),
     'node'                   => t('Docs'),
   );
@@ -263,8 +263,8 @@ function drop_start_generate_form_submit($form, &$form_state) {
     _drop_start_generate_tasks($uid);
   }
 
-  if (!empty($selected['dropgoals'])) {
-    _drop_start_generate_goals($uid);
+  if (!empty($selected['drop_habits'])) {
+    _drop_start_generate_habits($uid);
   }
 
   if (!empty($selected['droptime']) && !empty($project_ids)) {
@@ -864,10 +864,10 @@ function _drop_start_generate_tasks($uid) {
 }
 
 /**
- * Generate sample goals.
+ * Generate sample habits.
  */
-function _drop_start_generate_goals($uid) {
-  $goals = array(
+function _drop_start_generate_habits($uid) {
+  $habits = array(
     array('label' => 'Review daily progress reports', 'frequency' => 'daily',
       'description' => 'Check progress dashboards for all venue construction projects every morning.'),
     array('label' => 'Team standup meeting', 'frequency' => 'specific_days', 'days' => '1,3,5',
@@ -878,8 +878,8 @@ function _drop_start_generate_goals($uid) {
       'description' => 'Monthly review of spending against budget for all departments.'),
   );
 
-  foreach ($goals as $data) {
-    $goal = entity_create('drop_goal', array(
+  foreach ($habits as $data) {
+    $habit = entity_create('drop_habit', array(
       'label'       => $data['label'],
       'description' => $data['description'],
       'frequency'   => $data['frequency'],
@@ -887,8 +887,8 @@ function _drop_start_generate_goals($uid) {
       'active'      => 1,
       'uid'         => $uid,
     ));
-    $goal->save();
-    drop_start_track('drop_goal', $goal->gid);
+    $habit->save();
+    drop_start_track('drop_habit', $habit->hid);
   }
 }
 
