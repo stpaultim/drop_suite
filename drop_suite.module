@@ -493,7 +493,7 @@ function drop_suite_theme() {
 function drop_suite_block_info() {
   $blocks['drop_nav'] = array(
     'info'        => t('Drop Navigation'),
-    'description' => t('Primary navigation bar for the Drop module suite (CRM, Tasks, Tickets, Time, Goals).'),
+    'description' => t('Primary navigation bar for the Drop module suite (CRM, Tasks, Tickets, Time, Habits).'),
     'cache'       => BACKDROP_NO_CACHE,
   );
   $blocks['drop_section_nav'] = array(

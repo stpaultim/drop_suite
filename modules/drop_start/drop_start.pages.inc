@@ -167,7 +167,7 @@ function _drop_start_entity_type_labels() {
     'crm_membership_term'    => t('Membership terms'),
     'crm_membership_payment' => t('Membership payments'),
     'drop_task'              => t('Tasks'),
-    'drop_goal'              => t('Goals'),
+    'drop_goal'              => t('Habits'),
     'drop_time_entry'        => t('Time entries'),
     'node'                   => t('Docs'),
   );

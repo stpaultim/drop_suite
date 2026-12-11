@@ -438,7 +438,7 @@ function drop_start_available_modules() {
     $modules['droptasks'] = t('Tasks');
   }
   if (module_exists('dropgoals')) {
-    $modules['dropgoals'] = t('Goals');
+    $modules['dropgoals'] = t('Habits');
   }
   if (module_exists('droptime')) {
     $modules['droptime'] = t('Time entries');
